@@ -1,0 +1,8 @@
+Octo is an open-source agile tariff monitor for anyone to see half-hourly tariff rates from Octopus Energy.
+
+## Features
+- See half-hourly agile prices
+- See kWh/£ usage
+- Price notifications
+- Calculate cheapest time to run an appliance
+- Home screen widgets

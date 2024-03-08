@@ -2,6 +2,10 @@
 <div align="center">
     An unofficial FLOSS <a href="https://octopus.energy" target="_blank" rel="noopener noreferrer">Octopus Energy</a> agile tariff monitor built with privacy in mind
 </div>
+<br />
+<div align="center">
+    <img src="https://ci.codeberg.org/api/badges/13136/status.svg" alt="CI Status" align="center" />
+</div>
 
 ## About
 Octo is aimed at users who want a friendly way to see their electricity data, without sacrificing privacy.

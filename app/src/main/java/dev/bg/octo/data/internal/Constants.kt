@@ -8,7 +8,12 @@ import androidx.compose.ui.graphics.Color as ComposeColor
 
 @Immutable
 object Constants {
-    val TARIFF_CODES = listOf("AGILE-FLEX-22-11-25", "AGILE-FLEX-BB-23-02-08")
+    val TARIFF_CODES = listOf(
+        "AGILE-24-10-01",
+        "AGILE-BB-24-10-01",
+        "AGILE-FLEX-22-11-25",
+        "AGILE-FLEX-BB-23-02-08"
+    )
     val REGION_CODES = listOf('A', 'B', 'C', 'D', 'E', 'F', 'G', 'P', 'N', 'J', 'H', 'K', 'L', 'M')
     const val CACHE_TIMEOUT = 15 * 60 // 15 minutes
     const val TARIFF_FETCH_MINIMUM = 12

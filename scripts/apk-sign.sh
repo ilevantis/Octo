@@ -4,7 +4,7 @@
 [ -z "${APK_KS_ALIAS}" ] && { echo "Missing keystore alias (KS_ALIAS)"; exit 1; }
 [ -z "${APK_KS_PASS}" ] && { echo "Missing keystore password (KS_PASS)"; exit 1; }
 
-echo -n "$APK_KS" | base64 -d > /tmp/keystore.keystore
+echo -n "$APK_KS" | base64 -di > /tmp/keystore.keystore
 
 for file in ./app/build/outputs/apk/release/*.apk; do
     if [ -f "$file" ]; then

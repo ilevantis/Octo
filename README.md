@@ -23,6 +23,7 @@ Octo only uses dependencies licensed under permissive or copyleft licenses & at 
 
 ## Installation
 <div>
+    <a href="https://apt.izzysoft.de/fdroid/index/apk/dev.bg.octo" rel="noopener noreferrer" target=_blank><img src="./assets/IzzyOnDroidButtonGreyBorder.svg" height="100" alt="Get it on IzzyOnDroid"></a>&nbsp;&nbsp;&nbsp;
     <a href="https://codeberg.org/bg443/Octo/releases" rel="noopener noreferrer" target=_blank><img src="./assets/Codeberg.svg" height=100 alt="Get it on Codeberg" /></a>
     <a href="https://codeberg.org/bg443/Octo/releases.rss" rel="noopener noreferrer" target=_blank><img src="./assets/RSS.svg" width=128 height=100 alt="Follow with RSS" /></a>
     <a href="https://github.com/ImranR98/Obtainium" rel="noopener noreferrer" target="_blank"> <img src="./assets/Obtainium.png" alt="Get it on Obtainium" /></a>

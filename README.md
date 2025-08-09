@@ -4,7 +4,6 @@
 </div>
 <br />
 <div align="center">
-    <img src="https://ci.codeberg.org/api/badges/13136/status.svg" alt="CI Status" align="center" />&nbsp;
     <img src="https://shields.rbtlog.dev/simple/dev.bg.octo?style=flat-square" alt="Reproducibility" />
 </div>
 
